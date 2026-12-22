@@ -57,4 +57,4 @@ Microsoft SC-300 · Microsoft SC-900 · ISC2 CC · Google Cybersecurity · Cisco
 
 Los laboratorios ocurren en **Mirador de Montepinar S. L.**, una empresa ficticia inspirada en *La que se avecina*. Si Antonio Recio administrara las identidades, exigiría MFA hasta para bajar la basura. El humor es del escenario; las configuraciones, las pruebas y las limitaciones están documentadas en cada repositorio.
 
-**Idiomas:** español (nativo) · inglés (C1) · francés (B2) · alemán (B1)
+**Idiomas:** español (nativo) · inglés (C1) · francés (B2) · alemán (A2)
