@@ -1,10 +1,10 @@
-# Guillermo Cuevas | Identity & Access Management
+# Guillermo Cuevas | Gestión de identidades y accesos (IAM)
+
+**Español** · [English](README.en.md)
 
 **SC-300 · Microsoft Entra ID · Active Directory · Okta · PowerShell · Python**
 
-*Junior IAM analyst in career transition. I build and document hands-on identity labs: hybrid identity, Conditional Access, SAML/OIDC, JIT privileged access and sign-in log investigation. English C1. Based in Spain, open to remote.*
-
-Profesional en transición hacia la gestión de identidades y accesos. Busco mi primer puesto como **IAM Analyst, técnico de identidades, administrador Entra ID / Microsoft 365 o analista SOC N1**.
+Profesional en transición hacia la gestión de identidades y accesos. Busco mi primer puesto como **analista IAM, técnico de identidades, administrador Entra ID / Microsoft 365 o analista SOC N1**. Vivo en España y estoy abierto a teletrabajo.
 
 📫 [LinkedIn](https://www.linkedin.com/in/guillermocuevasarroyo)
 
