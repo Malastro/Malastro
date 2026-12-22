@@ -59,4 +59,4 @@ Microsoft SC-300 · Microsoft SC-900 · ISC2 CC · Google Cybersecurity · Cisco
 
 The labs take place at **Mirador de Montepinar S. L.**, a fictional company inspired by the Spanish sitcom *La que se avecina*. If its character Antonio Recio managed identities, he would require MFA just to take out the rubbish. The humour belongs to the scenario; configurations, tests and limitations are documented in each repository.
 
-**Languages:** Spanish (native) · English (C1) · French (B2) · German (B1)
+**Languages:** Spanish (native) · English (C1) · French (B2) · German (A2)
