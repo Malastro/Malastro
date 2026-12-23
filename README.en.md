@@ -4,7 +4,7 @@
 
 **SC-300 · Microsoft Entra ID · Active Directory · Okta · PowerShell · Python**
 
-Career changer moving into identity and access management. I am looking for my first role as an **IAM analyst, identity technician, Entra ID / Microsoft 365 administrator or SOC L1 analyst**. Based in Spain and open to remote work.
+Career changer moving into identity and access management. I am interested in **IAM analyst, identity technician, Entra ID / Microsoft 365 administrator and SOC L1 analyst** roles. Based in Spain and open to remote work.
 
 > The lab repositories are written in Spanish.
 

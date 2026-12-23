@@ -4,7 +4,7 @@
 
 **SC-300 · Microsoft Entra ID · Active Directory · Okta · PowerShell · Python**
 
-Profesional en transición hacia la gestión de identidades y accesos. Busco mi primer puesto como **analista IAM, técnico de identidades, administrador Entra ID / Microsoft 365 o analista SOC N1**. Vivo en España y estoy abierto a teletrabajo.
+Profesional en transición hacia la gestión de identidades y accesos. Me interesan los puestos de **analista IAM, técnico de identidades, administrador Entra ID / Microsoft 365 y analista SOC N1**. Vivo en España y estoy abierto a teletrabajo.
 
 📫 [LinkedIn](https://www.linkedin.com/in/guillermocuevasarroyo)
 
